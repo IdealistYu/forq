@@ -1,0 +1,611 @@
+{
+ "stats": {
+  "generated": 2787,
+  "examined": 120,
+  "equivalent": 0,
+  "generated_branch": 2701,
+  "generated_other": 86
+ },
+ "mutants": [
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "0"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "0"
+  },
+  {
+   "op": "gate-replace",
+   "branch": false,
+   "site": "1"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "1"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "1"
+  },
+  {
+   "op": "gate-replace",
+   "branch": false,
+   "site": "3"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "3"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "3"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "4"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "4"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "4"
+  },
+  {
+   "op": "gate-replace",
+   "branch": false,
+   "site": "6"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "6"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "6"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "6"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "6"
+  },
+  {
+   "op": "gate-replace",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "9"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "9"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "9"
+  },
+  {
+   "op": "gate-replace",
+   "branch": false,
+   "site": "10"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "10"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "10"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "10"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "10"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "10"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "10"
+  },
+  {
+   "op": "gate-replace",
+   "branch": false,
+   "site": "12"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "12"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "12"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "12"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "12"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "12"
+  },
+  {
+   "op": "gate-replace",
+   "branch": false,
+   "site": "13"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "13"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "13"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "13"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "13"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "13"
+  },
+  {
+   "op": "gate-replace",
+   "branch": false,
+   "site": "15"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "15"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "15"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "15"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "15"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "15"
+  },
+  {
+   "op": "gate-replace",
+   "branch": false,
+   "site": "16"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "16"
+  },
+  {
+   "op": "ctrl-target-swap",
+   "branch": false,
+   "site": "16"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:1<->61"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:2<->12"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:3<->18"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:3<->21"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:3<->26"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:3<->34"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:3<->43"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:4<->15"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:4<->43"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:5<->11"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:6<->34"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:6<->63"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:7<->11"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:8<->18"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:9<->26"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:10<->35"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:11<->23"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:11<->51"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:12<->25"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:15<->28"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:15<->52"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:17<->28"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:19<->46"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:20<->46"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:20<->56"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:22<->53"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:23<->26"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:24<->28"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:24<->44"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:25<->26"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:28<->35"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:28<->37"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:31<->41"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:33<->42"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:35<->62"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:36<->38"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:40<->51"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:40<->63"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:42<->52"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:42<->56"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:49<->56"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:51<->58"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:56<->58"
+  },
+  {
+   "op": "case-swap",
+   "branch": true,
+   "site": "18:56<->59"
+  },
+  {
+   "op": "gate-replace",
+   "branch": true,
+   "site": "18.2.10.0"
+  },
+  {
+   "op": "gate-delete",
+   "branch": true,
+   "site": "18.2.23.1"
+  },
+  {
+   "op": "gate-replace",
+   "branch": true,
+   "site": "18.2.27.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "18.2.31.0"
+  },
+  {
+   "op": "gate-replace",
+   "branch": true,
+   "site": "18.2.32.0"
+  },
+  {
+   "op": "gate-replace",
+   "branch": true,
+   "site": "18.2.35.0"
+  },
+  {
+   "op": "gate-replace",
+   "branch": true,
+   "site": "18.2.37.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "18.2.42.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "18.2.47.1"
+  },
+  {
+   "op": "gate-delete",
+   "branch": true,
+   "site": "18.2.53.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "18.2.53.2"
+  },
+  {
+   "op": "gate-delete",
+   "branch": true,
+   "site": "18.2.55.1"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "18.2.56.1"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "18.2.57.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "18.2.60.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "18.2.62.1"
+  },
+  {
+   "op": "clbit-swap",
+   "branch": false,
+   "site": "2"
+  },
+  {
+   "op": "clbit-swap",
+   "branch": false,
+   "site": "8"
+  },
+  {
+   "op": "clbit-swap",
+   "branch": false,
+   "site": "14"
+  }
+ ]
+}

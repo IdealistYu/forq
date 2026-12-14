@@ -1,0 +1,54 @@
+{
+ "surface17": {
+  "group": "larger",
+  "qubits": 17,
+  "inputs": 9,
+  "gates": 78,
+  "measurements": 8,
+  "branches": 32,
+  "ceiling_min": 0.999999999999999,
+  "ceiling_max": 1.0,
+  "ceiling_mean": 0.9999999999999993,
+  "haar_mean_reach": 0.0624999999999999,
+  "desc": "Distance-3 surface code decoder"
+ },
+ "usd": {
+  "group": "frac",
+  "qubits": 2,
+  "inputs": 1,
+  "gates": 10,
+  "measurements": 2,
+  "branches": 4,
+  "ceiling_min": 0.5857864376269047,
+  "ceiling_max": 0.9999999999999998,
+  "ceiling_mean": 0.7499999999999998,
+  "haar_mean_reach": 0.42677669529663675,
+  "desc": "Unambiguous state discrimination and resend"
+ },
+ "qpeising2": {
+  "group": "frac",
+  "qubits": 4,
+  "inputs": 2,
+  "gates": 34,
+  "measurements": 2,
+  "branches": 6,
+  "ceiling_min": 0.770151152934068,
+  "ceiling_max": 0.8945480279699564,
+  "ceiling_mean": 0.795523158280225,
+  "haar_mean_reach": 0.49999999999999883,
+  "desc": "Phase estimation on an Ising Trotter step (2 qubits)"
+ },
+ "qpeising3": {
+  "group": "frac",
+  "qubits": 5,
+  "inputs": 3,
+  "gates": 52,
+  "measurements": 2,
+  "branches": 6,
+  "ceiling_min": 0.9905408891876055,
+  "ceiling_max": 0.9937814332688193,
+  "ceiling_mean": 0.9917516686605227,
+  "haar_mean_reach": 0.4999999999999983,
+  "desc": "Phase estimation on an Ising Trotter step (3 qubits)"
+ }
+}

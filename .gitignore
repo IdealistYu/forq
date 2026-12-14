@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+results/smoke/
+# raw results are unpacked from forq-results.tar.gz
+results/main/
+results/shots/
+results/surface/
+results/oracle/

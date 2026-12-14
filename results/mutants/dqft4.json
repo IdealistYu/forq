@@ -1,0 +1,211 @@
+{
+ "stats": {
+  "generated": 40,
+  "examined": 40,
+  "equivalent": 0,
+  "generated_branch": 27,
+  "generated_other": 13
+ },
+ "mutants": [
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "0"
+  },
+  {
+   "op": "cond-negate",
+   "branch": true,
+   "site": "2"
+  },
+  {
+   "op": "gate-delete",
+   "branch": true,
+   "site": "2.2.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "2.2.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "2.2.0"
+  },
+  {
+   "op": "angle-negate",
+   "branch": true,
+   "site": "2.2.0"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "3"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "3"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "3"
+  },
+  {
+   "op": "cond-negate",
+   "branch": true,
+   "site": "5"
+  },
+  {
+   "op": "gate-delete",
+   "branch": true,
+   "site": "5.2.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "5.2.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "5.2.0"
+  },
+  {
+   "op": "angle-negate",
+   "branch": true,
+   "site": "5.2.0"
+  },
+  {
+   "op": "cond-negate",
+   "branch": true,
+   "site": "6"
+  },
+  {
+   "op": "gate-delete",
+   "branch": true,
+   "site": "6.2.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "6.2.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "6.2.0"
+  },
+  {
+   "op": "angle-negate",
+   "branch": true,
+   "site": "6.2.0"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "7"
+  },
+  {
+   "op": "cond-negate",
+   "branch": true,
+   "site": "9"
+  },
+  {
+   "op": "gate-delete",
+   "branch": true,
+   "site": "9.2.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "9.2.0"
+  },
+  {
+   "op": "angle-negate",
+   "branch": true,
+   "site": "9.2.0"
+  },
+  {
+   "op": "cond-negate",
+   "branch": true,
+   "site": "10"
+  },
+  {
+   "op": "gate-delete",
+   "branch": true,
+   "site": "10.2.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "10.2.0"
+  },
+  {
+   "op": "angle-negate",
+   "branch": true,
+   "site": "10.2.0"
+  },
+  {
+   "op": "cond-negate",
+   "branch": true,
+   "site": "11"
+  },
+  {
+   "op": "gate-delete",
+   "branch": true,
+   "site": "11.2.0"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": true,
+   "site": "11.2.0"
+  },
+  {
+   "op": "angle-negate",
+   "branch": true,
+   "site": "11.2.0"
+  },
+  {
+   "op": "gate-delete",
+   "branch": false,
+   "site": "12"
+  },
+  {
+   "op": "wrong-qubit",
+   "branch": false,
+   "site": "12"
+  },
+  {
+   "op": "clbit-swap",
+   "branch": false,
+   "site": "1"
+  },
+  {
+   "op": "clbit-swap",
+   "branch": false,
+   "site": "4"
+  },
+  {
+   "op": "clbit-swap",
+   "branch": false,
+   "site": "8"
+  }
+ ]
+}

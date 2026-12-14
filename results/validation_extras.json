@@ -1,0 +1,32 @@
+{
+ "usd": {
+  "max_deviation_from_povm": 4.440892098500626e-16,
+  "min_fidelity_of_resent_state": 0.9999999999999994,
+  "tv": 0.0073468715659890625,
+  "noise_tv": 0.005153644723953068,
+  "paths": 3
+ },
+ "qpeising2": {
+  "max_deviation_of_first_bit": 1.887379141862766e-15,
+  "tv": 0.010052953910101584,
+  "noise_tv": 0.009141090393211527,
+  "paths": 4
+ },
+ "qpeising3": {
+  "max_deviation_of_first_bit": 2.9976021664879227e-15,
+  "tv": 0.012163059231333677,
+  "noise_tv": 0.011922208113457868,
+  "paths": 4
+ },
+ "surface17": {
+  "errors": "xyz",
+  "worst_recovery_fidelity": 0.9999999999999982,
+  "shots": 2000,
+  "tv": 0.13496060280440578,
+  "noise_tv": 0.132370066988435,
+  "paths": 256,
+  "compared": "record marginal",
+  "max_output_bit_deviation": 0.022999999999998078,
+  "output_bit_sd": 0.011180339887498949
+ }
+}
